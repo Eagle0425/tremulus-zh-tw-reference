@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; style-src 'self' blob:; connect-src 'self' blob:; img-src 'self' blob:; font-src 'self' blob:; base-uri 'none'; form-action 'none'">
+  <title>顫慄 Tremulus</title>
+  <link rel="stylesheet" href="unlock.css">
+  <script type="module" src="unlock.js"></script>
+</head>
+<body>
+  <main id="gate" class="gate">
+    <p class="imprint">TREMULUS</p>
+    <h1>顫慄</h1>
+    <p>輸入共用密碼，開啟玩家手冊與守密人工作台。</p>
+    <form id="unlock" hidden>
+      <label for="password">網站密碼</label>
+      <input id="password" type="password" autocomplete="off" required>
+      <button>解鎖</button>
+    </form>
+    <p id="gate-status" role="status">正在讀取網站版本…</p>
+    <noscript>開啟 JavaScript 後才能讀取網站。</noscript>
+  </main>
+  <div id="app" hidden></div>
+</body>
+</html>

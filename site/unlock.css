@@ -1,0 +1,25 @@
+:root {
+  color-scheme: dark;
+  background: #171a18;
+  color: #f2ebde;
+  font-family: system-ui, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  font-size: 100%;
+  line-height: 1.6;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+[hidden] { display: none !important; }
+.gate {
+  margin: min(15vh, 8rem) auto;
+  width: min(32rem, calc(100% - 2rem));
+  border: 1px solid #666255;
+  background: #222522;
+  padding: clamp(1.25rem, 5vw, 3rem);
+}
+.gate h1 { font: 700 clamp(3rem, 10vw, 5rem)/1.1 Georgia, "Noto Serif TC", serif; margin: .2em 0; }
+.imprint { font-family: Georgia, serif; letter-spacing: .22em; color: #d2af79; }
+.gate label { display: block; margin: 1.25rem 0 .25rem; }
+.gate input, .gate button { width: 100%; padding: .7rem; font: inherit; }
+.gate input { border: 1px solid #938a7b; background: #171a18; color: inherit; }
+.gate button { margin-top: .7rem; border: 0; background: #d2af79; color: #201a14; font-weight: 700; cursor: pointer; }
+#gate-status { color: #e0bb8a; }
